@@ -1,3 +1,5 @@
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="launchpad-status-grid icon">
+
 # launchpad-status-grid
 
 Drives a Novation Launchpad as a desk status display for a
