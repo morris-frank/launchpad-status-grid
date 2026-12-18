@@ -224,7 +224,7 @@ func TestALiveSessionPulsesRatherThanBeingAnimated(t *testing.T) {
 func TestASessionPadCanSayWhatItIs(t *testing.T) {
 	t.Parallel()
 	src := sessionSource{sessions: []app.Session{{
-		Tool: "claude", ID: "abc", Dir: "/w/soilytix/mario",
+		Tool: "claude", ID: "abc", Dir: "/w/morris-frank/cappy",
 		LastWrite: now.Add(-4 * time.Minute), ContextTokens: 80_000, ContextLimit: 200_000,
 	}}}
 	s := app.NewSessionsControl(src, nil)
@@ -233,7 +233,7 @@ func TestASessionPadCanSayWhatItIs(t *testing.T) {
 	}
 
 	got := s.Describe(now, app.Slot{Size: full})
-	for _, want := range []string{"claude", "mario", "4m ago", "60%"} {
+	for _, want := range []string{"claude", "cappy", "4m ago", "60%"} {
 		if !strings.Contains(got, want) {
 			t.Errorf("the pad says %q, want it to mention %q", got, want)
 		}

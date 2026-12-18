@@ -72,7 +72,7 @@ func (b *Board) ownsChrome(pad domain.Pad) bool {
 // Outcome is what a press did, in the only terms the board cares about.
 type Outcome struct {
 	// Note is a short line for the run log and the TUI, in the imperative past:
-	// "opened claude in soilytix/mario". Empty means the press was understood
+	// "opened claude in morris-frank/cappy". Empty means the press was understood
 	// and had nothing to say.
 	Note string
 	// Attention marks the pad as wanting a look — it flashes until the next

@@ -6,7 +6,7 @@
 // point of this repository is that mario can change without it. What it
 // shares with mario is the wire: the JSON the worker answers. The handful of
 // fields decoded here are the whole contract, and testdata/ holds mario's own
-// board fixtures (testdata/board in soilytix/mario) so a change to that shape
+// board fixtures (testdata/board in morris-frank/cappy) so a change to that shape
 // is caught by `mise run check` on the next copy.
 //
 // Who it asks as: MARIO_WORKER_TOKEN, sent as a bearer, as cappy sends a

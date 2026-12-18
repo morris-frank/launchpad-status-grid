@@ -1,5 +1,5 @@
 # mise is the single source of truth for runtimes and repository tools, as in
-# soilytix/mario. Exact resolved versions are recorded in the committed mise.lock.
+# morris-frank/cappy. Exact resolved versions are recorded in the committed mise.lock.
 min_version = "2026.7.18"
 
 [settings]

@@ -1,4 +1,4 @@
-# golangci-lint v2: soilytix/mario's linter set, at this repository's size.
+# golangci-lint v2: morris-frank/cappy's linter set, at this repository's size.
 version: "2"
 
 run:
@@ -53,5 +53,5 @@ linters:
           files:
             - "$all"
           deny:
-            - pkg: "github.com/Soilytix/mario"
+            - pkg: "github.com/morris-frank/cappy"
               desc: "this repository depends on none of mario's code; the worker's API is the contract"

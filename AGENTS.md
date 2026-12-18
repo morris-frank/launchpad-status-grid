@@ -8,7 +8,7 @@ the tests); this file only points at it.
 - `internal/launchpad/domain` and `app` hold the board's rules and import no
   adapter, terminal library or `net/http` (depguard). Adapters implement app's
   ports; `cmd/` wires them.
-- No import of `github.com/Soilytix/mario` (depguard). The worker's HTTP API is
+- No import of `github.com/morris-frank/cappy` (depguard). The worker's HTTP API is
   the only coupling. Its JSON fixtures live in
   `internal/launchpad/adapter/worker/testdata`, copied from mario's `testdata/board`.
 - Unknown is not zero: an unread or unmeasured reading is drawn grey or dark,

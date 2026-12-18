@@ -3,7 +3,7 @@
 # launchpad-status-grid
 
 Drives a Novation Launchpad as a desk status display for a
-[mario](https://github.com/Soilytix/mario) worker. The pads show agent
+[mario](https://github.com/morris-frank/cappy) worker. The pads show agent
 sessions, repositories, subscription quota and burn, all read from the
 worker's HTTP API. Beside them sit a visualiser of what the desk is playing
 and the media keys.
@@ -75,5 +75,5 @@ unavailable (no worker URL, no Launchpad attached), 130 interrupted.
   `liveaudio`, `spectrum`, `audiofile`, `mediakeys`, `tui` (the terminal preview)
 
 The worker's JSON is the contract. `internal/launchpad/adapter/worker/testdata`
-holds mario's own board fixtures (`testdata/board` in soilytix/mario). When
+holds mario's own board fixtures (`testdata/board` in morris-frank/cappy). When
 mario changes that shape, copy them again and run `mise run check`.

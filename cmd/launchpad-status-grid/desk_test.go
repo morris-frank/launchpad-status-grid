@@ -46,7 +46,7 @@ func desk(t *testing.T) *app.Board {
 	board, err := newBoard(sources{
 		sessions: fakeSessions{{Tool: "claude", ID: "a", Dir: "/w/mario", LastWrite: time.Now()}},
 		focus:    focusCommand{},
-		repos:    fakeRepos{{Name: "soilytix/mario", Dirty: true}},
+		repos:    fakeRepos{{Name: "morris-frank/cappy", Dirty: true}},
 		quota:    fakeQuota(deskStatus),
 		levels:   app.SyntheticLevels{},
 		media:    fakeMedia{},
@@ -120,7 +120,7 @@ func TestTheBoundPadsDescribeTheWorkersReading(t *testing.T) {
 	b := desk(t)
 	now := time.Now()
 	for pad, want := range map[domain.Pad]string{
-		grid(t, reposRow, 0):    "soilytix/mario",
+		grid(t, reposRow, 0):    "morris-frank/cappy",
 		grid(t, sessionsRow, 0): "mario",
 		grid(t, fiveHourRow, 0): "max",
 		grid(t, sevenDayRow, 1): "unmeasured",
